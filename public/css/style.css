@@ -1,0 +1,152 @@
+body {
+    font-family: "Plus Jakarta Sans", sans-serif !important;
+    font-optical-sizing: auto;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.container {
+    flex: 1;
+}
+
+.navbar {
+    height: 5rem;
+    background-color: #fff;
+}
+
+.fa-compass {
+    color: #fe4240;
+    font-size: 2rem;
+}
+
+.nav-link {
+    color: #222 !important;
+}
+
+.f-info-links a {
+    text-decoration: none;
+    color: #222;
+}
+
+.f-info-links a:hover {
+    text-decoration: underline dashed;
+}
+
+.f-info-links,
+.f-info-socials,
+.f-info-brand {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.f-info-socials i {
+    font-size: 1.2rem;
+    margin-right: 1rem;
+}
+
+.f-info {
+    text-align: center;
+    display: flex;
+    min-height: 8rem;
+    background-color: #ebebeb;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Listing grid */
+
+.listing-card {
+    width: 100%;
+    height: 100%;
+    border: none !important;
+    border-radius: 1rem !important;
+    overflow: hidden;
+    margin-bottom: 0;
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+}
+
+.listing-card .card-img-top {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    display: block;
+}
+
+.listing-card .card-body {
+    padding: 1rem !important;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.listing-card .card-title {
+    font-size: 1.1rem;
+    font-weight: 700;
+    min-height: 2.8rem;
+}
+
+.listing-card .card-description {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    min-height: 3rem;
+    color: #666;
+}
+
+.listing-card .listing-price {
+    font-weight: 600;
+    margin-top: auto;
+}
+
+.listing-card .btn {
+    width: 100%;
+    border-radius: 0.5rem;
+}
+
+/* Consistent grid columns */
+
+.listing-column {
+    display: flex;
+}
+
+/* Mobile adjustments */
+
+@media (max-width: 576px) {
+    .listing-card .card-img-top {
+        height: 220px;
+    }
+}
+.listing-link {
+    text-decoration: none;
+    color: #222;
+}
+
+.card-img-overlay {
+    opacity: 0;
+}
+.card-img-overlay:hover {
+    opacity: 0.2;
+    background-color: #fff;
+}
+
+.add-button {
+    background-color: #fe4240 !important;
+    border: none !important;
+}
+
+.show-img {
+    height: 30vh;
+    border: none;
+    margin-top:7px !important;
+}
+.btns {
+    display: flex;
+
+}
